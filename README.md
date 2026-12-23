@@ -14,7 +14,7 @@ Faço as ferramentas que uso para tocar, estudar e dar aula. Elas estão ficando
 | | Projeto | Para que serve | Situação |
 |:---:|---|---|---|
 | <img src="https://raw.githubusercontent.com/DaSilvaMoreno/pedaleira/main/Resources/icone-app.png" width="56" alt=""> | **[Pedaleira](https://github.com/DaSilvaMoreno/pedaleira)** | Efeitos para guitarra, baixo e violão (Windows, Android e VST3) | Código aberto |
-| <img src="https://sf2studio-site.pages.dev/img/trakvion/icone.png" width="56" alt=""> | **[Trakvion](https://sf2studio-site.pages.dev/trakvion)** | Playback multitrack para tocar ao vivo | [Baixar para Mac](https://github.com/DaSilvaMoreno/downloads#trakvion) · grátis em breve |
+| <img src="https://sf2studio-site.pages.dev/img/trakvion/icone.png" width="56" alt=""> | **[Trakvion](https://sf2studio-site.pages.dev/trakvion)** | Playback multitrack para tocar ao vivo | [Baixar para Mac](https://github.com/DaSilvaMoreno/downloads#trakvion) · [código aberto](https://github.com/DaSilvaMoreno/trakvion-app) |
 | <img src="https://sf2studio-site.pages.dev/img/icone.png" width="56" alt=""> | **[SF2 Studio Workstation](https://sf2studio-site.pages.dev/)** | Teclado ao vivo no computador, com timbres, pads e efeitos | Grátis em breve |
 | <img src="https://tabtoscore.aulascommatheus.workers.dev/icone-192.png" width="56" alt=""> | **[Aulas com Matheus](https://tabtoscore.aulascommatheus.workers.dev/)** | Aulas de música do zero, com vídeo e exercícios | Grátis, no navegador |
 
@@ -31,4 +31,4 @@ Faço as ferramentas que uso para tocar, estudar e dar aula. Elas estão ficando
 
 ---
 
-Achou um problema ou tem uma ideia para a Pedaleira? [Abra uma issue](https://github.com/DaSilvaMoreno/pedaleira/issues).
+Achou um problema ou tem uma ideia? Abra uma issue na [Pedaleira](https://github.com/DaSilvaMoreno/pedaleira/issues) ou no [Trakvion](https://github.com/DaSilvaMoreno/trakvion-app/issues).
